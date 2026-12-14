@@ -38,13 +38,6 @@ const faqs = [
 
 <template>
   <div class="site-shell">
-    <div class="topline">
-      <div class="container topline-inner">
-        <span><Globe2 :size="14" /> Shipping solutions for a connected world</span>
-        <div class="topline-links"><a href="#help">Help centre</a><span class="top-divider"></span><a href="mailto:hello@swiftexpress.com">Contact us</a></div>
-      </div>
-    </div>
-
     <header class="header">
       <div class="container nav-wrap">
         <a class="brand" href="#" aria-label="SwiftExpress home">
