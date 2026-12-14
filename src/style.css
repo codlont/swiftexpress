@@ -78,3 +78,139 @@ img, svg, video, canvas {
     transform: scale(.72);
   }
 }
+
+
+/* Visual refresh: stronger typography, real logistics photography, fewer decorative icons. */
+:root {
+  font-weight: 500;
+  --muted: #53657b;
+}
+body { color: #142b48; }
+p { font-weight: 500; color: #53657b; }
+.desktop-nav a, .login-link, .text-button, .button { font-weight: 800; }
+.brand-name { font-weight: 900; }
+.hero { background: #f2f5f9; }
+.hero-copy { max-width: 590px; }
+.hero h1 { font-weight: 900; }
+.hero-lead { color: #4c5f76; font-size: 16px; font-weight: 600; line-height: 1.75; }
+.hero-photo {
+  height: 430px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 18px;
+  position: relative;
+  display: block;
+  box-shadow: 0 24px 55px rgba(16,39,70,.18);
+}
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, rgba(8,25,45,.72));
+}
+.hero-photo img, .photo-service img, .business-photo img, .network-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photo-caption {
+  position: absolute;
+  z-index: 2;
+  left: 24px;
+  right: 20px;
+  bottom: 23px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+}
+.photo-caption b, .photo-caption small { display: block; }
+.photo-caption b { font-size: 17px; font-weight: 900; }
+.photo-caption small { color: #e5edf7; font-size: 12px; font-weight: 600; margin-top: 5px; }
+.caption-dot { width: 10px; height: 10px; flex: 0 0 10px; border-radius: 50%; background: #ff914f; box-shadow: 0 0 0 6px #ffffff25; }
+.section-heading h2, .business-copy h2, .faq-layout h2, .network-content h2, .quote-copy h2 { font-weight: 900; }
+.section-heading>p, .service-card p, .business-copy>p, .network-content>p,
+.faq-layout>div:first-child>p, .faq-item>p { color: #52647a; font-weight: 500; }
+.tracking-intro h2, .service-card h3, .values-grid h3 { font-weight: 800; }
+.tracking-intro p { color: #5d6e83; font-weight: 600; }
+.service-grid { gap: 20px; }
+.service-card.photo-service {
+  padding: 0;
+  overflow: hidden;
+  min-height: 0;
+  background: #fff;
+  border-radius: 12px;
+}
+.photo-service img { height: 185px; }
+.service-card-copy { padding: 23px 24px 25px; }
+.service-card .service-number { color: #53677f; font-weight: 900; }
+.service-card h3 { font-size: 19px; }
+.service-card p { font-size: 13px; line-height: 1.7; min-height: 66px; }
+.service-card>a { font-size: 12px; font-weight: 800; }
+.business-photo {
+  height: 390px;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  background: #e7edf4;
+  box-shadow: 0 20px 45px rgba(16,39,70,.13);
+}
+.business-photo::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, rgba(8,25,45,.75));
+}
+.business-photo-label {
+  position: absolute;
+  z-index: 1;
+  bottom: 25px;
+  left: 25px;
+  right: 25px;
+  color: white;
+}
+.business-photo-label b, .business-photo-label span { display: block; }
+.business-photo-label b { font-size: 21px; font-weight: 900; }
+.business-photo-label span { margin-top: 7px; color: #e5edf7; font-size: 12px; font-weight: 600; }
+.network-section { min-height: 430px; }
+.network-photo {
+  width: 43%;
+  height: 330px;
+  right: 4%;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 22px 55px rgba(16,39,70,.16);
+}
+.network-photo img { object-position: center; }
+.network-content h2 { font-size: 46px; }
+.network-pills span { font-size: 11px; font-weight: 700; }
+.eyebrow { font-size: 11px; font-weight: 900; }
+.footer-column>a, .footer-contact p { font-weight: 600; }
+@media (max-width: 680px) {
+  .hero-photo { height: 260px; border-radius: 12px; }
+  .photo-caption { left: 16px; bottom: 16px; }
+  .photo-caption b { font-size: 14px; }
+  .photo-caption small { font-size: 10px; }
+  .hero-lead { font-size: 14px; }
+  .service-card.photo-service { min-height: 0; }
+  .photo-service img { height: 190px; }
+  .service-card-copy { padding: 20px; }
+  .service-card p { min-height: 0; font-size: 12px; }
+  .business-photo { height: 275px; }
+  .business-photo-label { left: 18px; bottom: 18px; }
+  .business-photo-label b { font-size: 18px; }
+  .network-section { min-height: 650px; }
+  .network-content { padding-bottom: 310px; }
+  .network-photo {
+    width: calc(100% - 36px);
+    height: 245px;
+    right: 18px;
+    bottom: 25px;
+    top: auto;
+    transform: none;
+  }
+  .network-content h2 { font-size: 38px; }
+}
