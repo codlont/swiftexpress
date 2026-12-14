@@ -524,3 +524,71 @@ p { font-weight: 500; color: #53657b; }
   .editorial-image-row { grid-template-columns:1fr; gap:12px; margin-top:26px; }
   .editorial-image-row img { height:220px; }
 }
+
+
+/* Four-stage shipment tracking journey */
+.shipment-timeline {
+  margin-top: 30px;
+  padding: 25px 28px 20px;
+  border: 1px solid #e4eaf1;
+  border-radius: 10px;
+  background: #f8fafd;
+}
+.timeline-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.timeline-heading span { color: #183251; font-size: 10px; font-weight: 900; letter-spacing: 1.2px; }
+.timeline-heading small { color: #8492a4; font-size: 10px; }
+.timeline-track {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.timeline-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+.timeline-stage::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 9px;
+  right: -1px;
+  height: 2px;
+  background: #1764d8;
+}
+.timeline-stage:last-child::before { display: none; }
+.timeline-dot {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 18px;
+  height: 18px;
+  border: 4px solid #1764d8;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 3px #e5efff;
+}
+.timeline-stage strong, .timeline-stage small { display: block; }
+.timeline-stage strong { color: #183251; font-size: 12px; font-weight: 800; }
+.timeline-stage small { max-width: 170px; margin-top: 5px; color: #7a899b; font-size: 10px; line-height: 1.5; }
+.timeline-stage.delivered .timeline-dot { background: #1764d8; box-shadow: 0 0 0 4px #dceaff; }
+.timeline-stage.delivered strong { color: #1764d8; }
+@media(max-width:680px) {
+  .shipment-timeline { padding: 21px 17px; }
+  .timeline-heading { align-items: flex-start; flex-direction: column; gap: 5px; margin-bottom: 20px; }
+  .timeline-track { grid-template-columns: 1fr; gap: 0; }
+  .timeline-stage { min-height: 67px; flex-direction: row; align-items: flex-start; gap: 13px; }
+  .timeline-stage::before { top: 17px; bottom: -1px; left: 8px; right: auto; width: 2px; height: auto; }
+  .timeline-stage:last-child { min-height: 28px; }
+  .timeline-stage:last-child::before { display: none; }
+  .timeline-stage strong { padding-top: 1px; }
+  .timeline-stage small { margin-top: 4px; }
+}
