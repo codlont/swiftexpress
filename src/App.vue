@@ -91,19 +91,9 @@ const faqs = [
               <div><strong>Built around reliability</strong><small>Clear communication at every step</small></div>
             </div>
           </div>
-          <div class="hero-visual" aria-label="Illustration of a SwiftExpress delivery package">
-            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-            <div class="floating-tag tag-top"><span class="tag-icon"><Globe2 :size="17" /></span><span><b>Worldwide reach</b><small>One connected journey</small></span></div>
-            <div class="parcel-scene">
-              <div class="parcel-shadow"></div>
-              <div class="parcel-box">
-                <div class="box-top"></div><div class="box-front"><span class="box-logo">S<span>X</span></span><span class="box-label">SWIFTEXPRESS<br /><small>MOVING THE WORLD FORWARD</small></span></div><div class="box-side"></div>
-              </div>
-              <div class="route-line"><span></span><span></span><span></span></div>
-              <div class="plane-badge"><Plane :size="22" /></div>
-            </div>
-            <div class="floating-tag tag-bottom"><span class="tag-icon orange"><Truck :size="18" /></span><span><b>Door to door</b><small>Convenience that travels</small></span></div>
-            <div class="hero-coordinate">06° 27' N&nbsp; · &nbsp;03° 23' E</div>
+          <div class="hero-visual hero-photo">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=85" alt="Modern logistics warehouse with parcels ready for delivery" />
+            <div class="photo-caption"><span class="caption-dot"></span><span><b>Moving the world forward</b><small>From local deliveries to global logistics</small></span></div>
           </div>
         </div>
         <div class="container hero-bottom"><span>DOMESTIC DELIVERY</span><i></i><span>INTERNATIONAL SHIPPING</span><i></i><span>BUSINESS LOGISTICS</span></div>
@@ -126,9 +116,9 @@ const faqs = [
         <div class="container">
           <div class="section-heading"><div><div class="eyebrow dark-eyebrow">WHAT WE DO</div><h2>Delivery solutions<br />that move with you.</h2></div><p>Flexible shipping services designed around the way people and businesses send, receive and grow.</p></div>
           <div class="service-grid">
-            <article class="service-card"><div class="service-icon"><Truck :size="24" /></div><div class="service-number">01 / DOMESTIC</div><h3>Domestic delivery</h3><p>Send parcels and documents across cities and regions with dependable local delivery solutions.</p><a href="#quote">Explore service <ArrowUpRight :size="16" /></a></article>
-            <article class="service-card featured"><div class="service-icon"><Plane :size="24" /></div><div class="service-number">02 / INTERNATIONAL</div><h3>International shipping</h3><p>Connect with customers, family and partners across borders through coordinated shipping.</p><a href="#quote">Explore service <ArrowUpRight :size="16" /></a></article>
-            <article class="service-card"><div class="service-icon"><Warehouse :size="24" /></div><div class="service-number">03 / BUSINESS</div><h3>Business logistics</h3><p>Practical shipping and fulfilment support for growing teams, retailers and enterprises.</p><a href="#business">Explore service <ArrowUpRight :size="16" /></a></article>
+            <article class="service-card photo-service"><img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=900&q=85" alt="Courier delivery van on the road" /><div class="service-card-copy"><div class="service-number">01 / DOMESTIC</div><h3>Domestic delivery</h3><p>Send parcels and documents across cities and regions with dependable local delivery solutions.</p><a href="#quote">Explore service <ArrowUpRight :size="16" /></a></div></article>
+            <article class="service-card photo-service featured"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=85" alt="Passenger aircraft flying above the clouds" /><div class="service-card-copy"><div class="service-number">02 / INTERNATIONAL</div><h3>International shipping</h3><p>Connect with customers, family and partners across borders through coordinated shipping.</p><a href="#quote">Explore service <ArrowUpRight :size="16" /></a></div></article>
+            <article class="service-card photo-service"><img src="https://images.unsplash.com/photo-1586528116493-a029325540fa?auto=format&fit=crop&w=900&q=85" alt="Organised parcels in a distribution warehouse" /><div class="service-card-copy"><div class="service-number">03 / BUSINESS</div><h3>Business logistics</h3><p>Practical shipping and fulfilment support for growing teams, retailers and enterprises.</p><a href="#business">Explore service <ArrowUpRight :size="16" /></a></div></article>
           </div>
         </div>
       </section>
@@ -151,14 +141,14 @@ const faqs = [
 
       <section id="business" class="section business-section">
         <div class="container business-layout">
-          <div class="business-art"><div class="art-circle"></div><div class="art-card art-card-main"><BarChart3 :size="28" /><strong>One view.<br />More control.</strong><span>Business shipping workspace</span></div><div class="art-card art-card-small"><Boxes :size="21" /><span>Shipments<br /><b>Organised</b></span></div><div class="art-line"></div></div>
+          <div class="business-art business-photo"><img src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=1200&q=85" alt="Delivery truck transporting packages" /><div class="business-photo-label"><b>Logistics that works harder</b><span>Built around the needs of growing businesses</span></div></div>
           <div class="business-copy"><div class="eyebrow dark-eyebrow">FOR GROWING BUSINESSES</div><h2>More than delivery.<br /><span>A better way to move business.</span></h2><p>Make shipping part of your advantage. SwiftExpress is being built to give business customers a simpler way to manage their deliveries and logistics.</p><div class="business-features"><div><CheckCircle2 :size="18" /><span><b>Shipment visibility</b><small>Keep your delivery activity organised.</small></span></div><div><CheckCircle2 :size="18" /><span><b>Designed to scale</b><small>Support for regular and growing shipping needs.</small></span></div><div><CheckCircle2 :size="18" /><span><b>Dedicated support</b><small>A clear point of contact for your business.</small></span></div></div><a class="button" href="mailto:hello@swiftexpress.com?subject=SwiftExpress%20Business%20Enquiry">Talk to our team <ArrowRight :size="17" /></a></div>
         </div>
       </section>
 
       <section id="network" class="network-section">
         <div class="container network-content"><div class="eyebrow">CONNECTED BY POSSIBILITY</div><h2>Local knowledge.<br /><span>Global ambition.</span></h2><p>We are building a connected delivery network designed to bring people, businesses and destinations closer together.</p><div class="network-pills"><span><Globe2 :size="16" /> International routes</span><span><MapPin :size="16" /> Local delivery partners</span><span><Zap :size="16" /> Smarter logistics</span></div></div>
-        <div class="network-globe"><div class="globe-ring ring-a"></div><div class="globe-ring ring-b"></div><div class="globe-core"><Globe2 :size="150" :stroke-width="0.7" /></div><span class="globe-point point-a"></span><span class="globe-point point-b"></span><span class="globe-point point-c"></span></div>
+        <div class="network-globe network-photo"><img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1200&q=85" alt="Cargo containers at an international shipping port" /></div>
       </section>
 
       <section id="about" class="section why-section"><div class="container"><div class="section-heading"><div><div class="eyebrow dark-eyebrow">THE SWIFTEXPRESS DIFFERENCE</div><h2>Every shipment<br />deserves care.</h2></div><p>We believe delivery should feel straightforward, transparent and dependable, whether you are sending one parcel or managing shipments for a business.</p></div><div class="values-grid"><div><ShieldCheck :size="25" /><h3>Reliability first</h3><p>Thoughtful processes and clear updates at every stage.</p></div><div><Clock3 :size="25" /><h3>Time matters</h3><p>Delivery experiences designed around your schedule.</p></div><div><Headset :size="25" /><h3>Human support</h3><p>Helpful communication when you need an answer.</p></div><div><Globe2 :size="25" /><h3>Global outlook</h3><p>A connected approach to moving things across borders.</p></div></div></div></section>
