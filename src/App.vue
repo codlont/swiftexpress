@@ -119,7 +119,7 @@ const faqs = [
             <button class="button" type="submit">Track package <ArrowRight :size="17" /></button>
           </form>
           <p v-if="trackingMessage" class="form-message">{{ trackingMessage }}</p>
-          <div class="shipment-timeline" aria-label="Example shipment journey">
+          <div v-if="trackingNumber.trim()" class="shipment-timeline" aria-label="Example shipment journey">
             <div class="timeline-heading"><span>SHIPMENT JOURNEY</span><small>Example tracking stages</small></div>
             <div class="timeline-track">
               <div class="timeline-stage"><span class="timeline-dot"></span><div><strong>Processing</strong><small>Shipment is being prepared</small></div></div>
